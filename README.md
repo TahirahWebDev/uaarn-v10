@@ -48,7 +48,7 @@ This backend powers the UAARN platform's AI features, providing personalized car
 ## Technologies Used
 
 - FastAPI
-- Google Gemini
+- OpenAI GPT-3.5-turbo
 - Langdetect
 - OpenAI Agents
 - uvicorn

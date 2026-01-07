@@ -20,7 +20,7 @@ external_client = AsyncOpenAI(
 )
 
 model = OpenAIChatCompletionsModel(
-    model="google/gemini-flash-2.0",
+    model="openai/gpt-3.5-turbo",
     openai_client=external_client
 )
 
